@@ -1,0 +1,17 @@
+demplot_id,crop_name,hst_min,hst_max,soil_moisture_min,soil_moisture_max,soil_ph_min,soil_ph_max,n_ppm_threshold,days_since_last_fert_min,target_fertilizer_grams,action_note
+0,Bunga Pacah,1,14,50.0,80.0,5.5,7.0,40.0,7,0.0,Fase awal - mengandalkan pupuk dasar
+0,Bunga Pacah,15,40,50.0,75.0,5.5,6.8,35.0,10,70.0,Injeksi fertigasi susulan ke-1 (vegetatif aktif)
+0,Bunga Pacah,41,70,50.0,75.0,5.5,6.8,30.0,14,65.0,Injeksi fertigasi susulan ke-2 (inisiasi bunga)
+0,Bunga Pacah,15,70,0.0,49.9,5.5,6.8,35.0,10,0.0,Tunda pupuk - tanah terlalu kering wajib siram air dahulu
+0,Bunga Pacah,15,70,50.0,100.0,0.0,5.4,35.0,10,0.0,Tunda pupuk - tanah terlalu masam berisiko toksik
+1,Sayuran Hijau,1,9,55.0,80.0,6.0,7.0,50.0,5,0.0,Fase adaptasi bibit - pupuk dasar cukup
+1,Sayuran Hijau,10,20,55.0,80.0,6.0,7.0,45.0,7,100.0,Injeksi fertigasi susulan utama pemacu daun
+1,Sayuran Hijau,21,28,55.0,80.0,6.0,7.0,40.0,7,100.0,Injeksi fertigasi susulan pelengkap
+1,Sayuran Hijau,29,45,0.0,100.0,0.0,14.0,0.0,0,0.0,Stop pemupukan - fase menjelang panen dan panen 35 HST
+1,Sayuran Hijau,10,28,75.1,100.0,6.0,7.0,40.0,7,0.0,Tunda pupuk - kelembaban tanah jenuh
+2,Cabai,1,14,60.0,80.0,5.5,7.0,50.0,7,0.0,Fase awal tanam - mengandalkan pupuk dasar bedengan
+2,Cabai,15,35,60.0,80.0,5.5,6.8,40.0,7,35.0,Injeksi fertigasi vegetatif mingguan
+2,Cabai,36,60,60.0,80.0,5.5,6.8,35.0,7,40.0,Injeksi fertigasi fase pembungaan dan buah muda
+2,Cabai,61,90,60.0,80.0,5.5,6.8,30.0,7,35.0,Injeksi fertigasi pemeliharaan buah masa panen
+2,Cabai,15,90,0.0,59.9,5.5,6.8,40.0,7,0.0,Tunda pupuk - lengas tanah di bawah kapasitas lapang
+2,Cabai,15,90,60.0,80.0,0.0,5.4,40.0,7,0.0,Tunda pupuk - pH masam wajib netralisir sebelum fertigasi
