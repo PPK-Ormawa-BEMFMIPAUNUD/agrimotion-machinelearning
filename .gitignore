@@ -51,3 +51,14 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Data and datasets
+data/
+*.csv
+
+# Pipeline & training scripts
+data_pipeline_dss.py
+train_dss_model.py
+
+# Root model artifacts (only models/ is tracked)
+/dss_fertilizer_model.joblib

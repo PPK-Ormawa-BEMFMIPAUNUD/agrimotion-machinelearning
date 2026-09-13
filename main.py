@@ -1,3 +1,4 @@
+import os
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 import joblib
@@ -6,7 +7,11 @@ import pandas as pd
 app = FastAPI(title="AgriMotion ML DSS Service")
 
 # Muat model saat service pertama kali aktif
-MODEL_PATH = "dss_fertilizer_model.joblib"
+MODEL_PATH = (
+    "models/dss_fertilizer_model.joblib"
+    if os.path.exists("models/dss_fertilizer_model.joblib")
+    else "dss_fertilizer_model.joblib"
+)
 try:
     model = joblib.load(MODEL_PATH)
 except Exception as e:
