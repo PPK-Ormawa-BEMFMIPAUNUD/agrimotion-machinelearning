@@ -57,8 +57,13 @@ data/
 *.csv
 
 # Pipeline & training scripts
+data_pipeline_*.py
 data_pipeline_dss.py
+train_*.py
 train_dss_model.py
+train_ews_model.py
 
 # Root model artifacts (only models/ is tracked)
-/dss_fertilizer_model.joblib
+/*.joblib
+!models/
+!models/*.joblib
